@@ -1,0 +1,33 @@
+{
+  "Introduction": {
+    "title": "Introduction",
+    "background": {
+      "title": "Background",
+      "paragraphs": [
+        "Field Work Practice (PKL) is a learning activity that gives students the opportunity to become familiar with and understand the working environment firsthand. Through this activity, students can apply the knowledge and skills they have acquired at school in a real workplace.",
+        "As information technology continues to develop rapidly, technology plays an important role in supporting a company's daily operations. One of these roles is IT Support, which is responsible for maintaining and handling various technical issues involving computers, software, networks, and other information technology systems.",
+        "During this internship, I had the opportunity to work as an IT Support staff member supporting Customer Service operations. Although IT Support does not always interact directly with customers, it plays an important behind-the-scenes role in ensuring that the devices and systems used by Customer Service function properly.",
+        "Through this internship, I gained experience in handling technical issues, installing and configuring software, maintaining computers, managing networks, and providing technical support to users. These experiences are expected to improve my skills, knowledge, discipline, and readiness to enter the workforce."
+      ]
+    },
+    "objectives": {
+      "title": "Internship Objectives",
+      "items": [
+        "Gain direct work experience in a company environment.",
+        "Understand the process of handling hardware and software problems.",
+        "Develop communication, teamwork, discipline, and responsibility.",
+        "Improve mental readiness and professionalism when entering the workforce."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of the Internship",
+      "items": [
+        "Understand the duties, responsibilities, and workflow of an IT Support professional in a company environment.",
+        "Understand the role of IT Support in supporting smooth Customer Service operations by providing technical assistance.",
+        "Improve the ability to analyze and solve technical problems systematically.",
+        "Develop professionalism, discipline, responsibility, and communication skills in the workplace.",
+        "Prepare myself with the competencies and experience required by the industrial sector."
+      ]
+    }
+  }
+}

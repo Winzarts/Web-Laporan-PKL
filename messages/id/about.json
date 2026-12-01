@@ -1,0 +1,20 @@
+{
+  "About": {
+    "title": "Bio Data",
+    "paragraphs": [
+      "Perkenalkan Nama saya Prayoga Majasta Mahendra, Siswa SMK Negeri 8 Malang yang menekuni jurusan Rekayasa Perangkat Lunak (RPL). Saat ini saya duduk di bangku kelas 12 RPL C. Saya memiliki minat di bidang teknologi khususnya dalam pengembangan suatu software baik dalam bentuk website, aplikasi, atau system software itu sendiri. Saya juga suka mencari tahu serta mengulik berbagai kondisi informasi teknologi saat ini, Saya suka mencari informasi dari berbagai media baik itu berita, media sosial, maupun ai.",
+      "Diluar Dunia Teknologi saya juga pernah melakukan pekerjaan sampingan seperti berjualan. produk produk yang pernah saya jual yaitu seperti akun game, makanan, dan minuman baik melalu media online maupun offline. Saya adalah pribadi yang suka mencari tahu akan sesuatu hal yang baru yang dapat di pelajari dan juga Saya juga suka mencari pengalaman baru untuk saya coba seperti pembuatanan IOT menggunakan ESP32 maupun mempelajari Bahasa pemrograman yang baru."
+    ],
+    "Biodata" : {
+      "fullname": "Prayoga Majasta Mahendra",
+      "ttl": "Malang, 9 Februari 2009",
+      "address": "JL. Dorowati Utara No.3",
+      "gender": "Laki - laki",
+      "agama": "Islam",
+      "sekolah": "SMKN 8 Malang",
+      "kelas": "XII RPL C",
+      "internplace": "PT Digital Solusi group",
+      "time": "6 Bulan"
+    }
+  }
+}

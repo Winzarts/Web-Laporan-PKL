@@ -1,0 +1,59 @@
+{
+  "CompanyProfile": {
+    "title": "Company Profile",
+    "companyName": "PT Digital Solusi Group",
+    "description": "PT Digital Solusi Group, commonly known as PT DSG, was established in 2018 and operates in the field of cybersecurity. Managed by an entrepreneur, the company provides software and hardware solutions as well as cybersecurity integration services. The company has teams with expertise in Vulnerability Assessment, Penetration Testing, IT Consulting, and Digital Security Solutions, helping organizations strengthen system reliability and prevent cyber threats at an early stage. DSG is also trusted as a reliable partner in providing licensed software, high-quality IT infrastructure, and comprehensive cybersecurity protection.",
+    "vision": "To shape a future in which digital transformation and security go hand in hand, creating a resilient and trusted digital ecosystem for every organization.",
+    "mission": [
+      "Deliver meaningful cybersecurity solutions that grow alongside your business.",
+      "Empower teams to build awareness, resilience, and confidence throughout their digital journey.",
+      "Become a long-term partner, not merely a service provider.",
+      "Help Indonesia move toward a safer and more sustainable digital transformation."
+    ],
+    "address": [
+      "PT Digital Solusi Grup",
+      "Jl. Dirgantara Permai Blok C IV No. 35,",
+      "Lesanpuro Village, Kedungkandang District, Malang City,",
+      "East Java 65138, Indonesia"
+    ],
+    "businessAreas": [
+      {
+        "business": "Software License Provider (CV Revantine)",
+        "description": "In addition to its cybersecurity services, PT Digital Solusi Group (PT DSG) offers software licenses—including antivirus activation keys, editing software, AI licenses, and Microsoft software licenses (such as Windows and Office)—catering to both B2B (business-to-business) and B2C (business-to-consumer) markets."
+      },
+      {
+        "business": "Penetration Testing Service Provider",
+        "description": "PT Digital Solusi Group provides penetration testing (pentest) services for companies seeking to conduct authorized, legal, and controlled cyberattack simulations. These tests evaluate the security robustness of systems, networks, or applications, aiming to identify security vulnerabilities before they can be exploited by malicious hackers."
+      },
+      {
+        "business": "IT Consulting Service Provider",
+        "description": "PT Digital Solusi Group offers professional IT consulting services, leveraging the expertise of information technology specialists to help businesses plan, evaluate, implement, and optimize their IT systems in alignment with their broader business objectives. This includes services such as the analysis and auditing of IT systems and infrastructure."
+      },
+      {
+        "business": "Web and Mobile Application Development Provider",
+        "description": "PT Digital Solusi Group provides web and mobile application development services. This includes solutions for companies looking to showcase their products and services to an online audience, as well as the development of ERP systems and marketplaces tailored to the company's specific needs."
+      },
+      {
+        "business": "Cybersecurity Hardware Installation Provider",
+        "description": "Beyond providing and selling software licenses, PT Digital Solusi Group also supplies cybersecurity hardware—such as Ruijie firewall appliances, inclusive of their respective firewall licenses."
+      }
+    ],
+    "organization": [
+      {
+        "name": "Mr. Dean (Dean Diyantha Putrandi)",
+        "position": "CEO/Owner",
+        "description": "The founder and Chief Executive Officer of PT DSG, responsible for making strategic decisions, directing the company's vision and mission, and overseeing overall operations."
+      },
+      {
+        "name": "Mr. Noval (Novaldi Nur Rochman Putra)",
+        "position": "COO",
+        "description": "One of the company's co-founders, serving as Chief Operating Officer and responsible for overseeing daily operations and implementing the CEO's strategies."
+      },
+      {
+        "name": "Mr. Henry (Henry Kurniawan)",
+        "position": "Pre-Sales/Mentor",
+        "description": "My mentor during my internship as an IT Support intern. He explained the products and how to operate them, and guided me in handling and solving problems when software did not work properly."
+      }
+    ]
+  }
+}

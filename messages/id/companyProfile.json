@@ -1,0 +1,59 @@
+{
+  "CompanyProfile": {
+    "title": "Profil IDUKA",
+    "companyName": "PT Digital Solusi Group",
+    "description": "PT. Digital Solusi Group atau sering di sebut sebagai PT DSG, Perusahaan yang berdiri sejak tahun 2018 yang bergerak pada bidang keamanan cyber atau cybersecurity yang di Kelola oleh seorang entrepreneur yang menawarkan jasa Solusi perangkat lunak, perangkat keras, dan integrasi keamanan siber. Perusahaan ini memiliki berbagai tim yang ahli dalam bidang keahlian di bidang Vulnerability Assessment, Penetration Testing, Konsultasi IT, dan Solusi Keamanan Digital yang membantu organisasi memperkuat keandalan sistem dan mencegah ancaman siber sejak dini. DSG juga dipercaya sebagai mitra yang andal dalam menyediakan perangkat lunak berlisensi, infrastruktur IT berkualitas tinggi, dan perlindungan keamanan siber yang menyeluruh.",
+    "vision": "Membentuk masa depan di mana transformasi digital dan keamanan berjalan beriringan, menciptakan ekosistem digital yang tangguh dan tepercaya bagi setiap organisasi.",
+    "mission": [
+      "Menghadirkan solusi keamanan siber yang bermakna dan berkembang bersama bisnis Anda.",
+      "Memberdayakan tim untuk membangun kesadaran, ketahanan, dan kepercayaan diri dalam perjalanan digital mereka.",
+      "Menjadi mitra jangka panjang, bukan sekadar penyedia layanan.",
+      "Mendorong Indonesia menuju transformasi digital yang lebih aman dan berkelanjutan."
+    ],
+    "address": [
+      "PT Digital Solusi Grup",
+      "Jl. Dirgantara Permai Blok C IV No. 35,",
+      "Kelurahan Lesanpuro, Kecamatan Kedungkandang, Kota Malang",
+      "Jawa Timur 65138, Indonesia"
+    ],
+    "businessAreas": [
+      {
+        "business": "Penyedia Lisensi Software (Cv. Revantine)",
+        "description": "Salah satu bidang usaha dari PT Digital Solusi Group selain jasa untuk keamanan siber PT DSG juga menjual lisensi software seperti produk lisensi aktivasi antivirus, software editing, lisensi ai, lisensi software microsoft baik windows dan office. Penjualan lisensi ini di jual baik untuk dari bisnis untuk bisnis dan bisnis ke customer"
+      },
+      {
+        "business": "Penyedia jasa Penetration Testing",
+        "description": "PT Digital Solusi Group menyediakan jasa Pentest (Penetration Testing) untuk perusahaan yang ingin melakukan simulasi serangan siber yang resmi, legal, dan terkontrol untuk menguji kekuatan keamanan sistem, jaringan, atau aplikasi yang bertujuan untuk menemukan celah keamanan sebelum dimanfaatkan oleh peretas jahat"
+      },
+      {
+        "business": "Penyedia Jasa Konsultasi IT",
+        "description": "PT Digital Solusi Group juga menyediakan layanan profesional dari tenaga ahli teknologi informasi untuk membantu bisnis merencanakan, mengevaluasi, mengimplementasikan, dan mengoptimalkan sistem TI agar sejalan dengan tujuan bisnis. Bentuk produk dari layanan ini adalah seperti Analisis dan audit sistem dan infrastruktur it"
+      },
+      {
+        "business": "Penyedia Jasa pembuatan aplikasi web maupun mobile",
+        "description": "PT Digital Solusi Group Menyediakan jasa pembuatan website maupun aplikasi mobile untuk kebutuhan perusahaan yang ingin mengenalkan produk penjualan atau jasa perusahaan yang ingin mengenalkan produk dan jasa yang mereka tawarkan ke khalayak secara online atau pembuatan sistem ERP dan Marketplace untuk Perusahaan mereka"
+      },
+      {
+        "business": "Penyedia Jasa pemasangan perangkat siber",
+        "description": "Selain menyediakan serta menjual lisensi perangkat lunak, PT Digital Solusi Group juga menyediakan perangkat keras untuk keamanan siber seperti perangkat keras firewall ruijee beserta lisensi firewall nya"
+      }
+    ],
+    "organization": [
+      {
+        "name": "Pak Dean (Dean Diyantha Putrandi)",
+        "position": "CEO/Owner",
+        "description": "Pendiri Perusahaan serta Chief Executive office dari perusahan PT DSG yang Mengambil keputusan strategis, mengarahkan visi dan misi perusahaan, serta mengawasi operasional secara keseluruhan."
+      },
+      {
+        "name": "Pak Noval (Novaldi Nur Rochman Putra)",
+        "position": "COO",
+        "description": "Salah satu pendiri juga yang menjabat sebagai Chief Operating Officer yang bertanggung jawab dalam mengawasi operasional harian perusahaan dan mengeksekusi strategi dari CEO."
+      },
+      {
+        "name": "Kak Henry (Henry Kurniawan)",
+        "position": "Pre-Sales/Mentor",
+        "description": "Mentor saya yang membimbing saya selama saya melaksanakan tugas sebagai intern IT Support yang menjelaskan tentang produk produk serta cara pengoperasiannya dan juga mengatasi serta memecahkan masalah apabila software tidak bekerja."
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Discussion": {
+    "title": "Pembahasan",
+    "completed": {
+      "tittle": "Tugas",
+      "paragraph": [
+        "Sebagai siswa PKL yang masuk di bidang IT Support engineer saya di tugaskan sebagai customer service di CV Revantine Store dibawah Bimbingan mentor saya yakni Kak Henry. Saya diberi tanggung jawab untuk membantu menjawab user yang terkendala baik dalam aktivasi, installasi dan pemakaian.",
+        "Selain itu juga sebelum kakak senior saya meninggalkan PT Digital Solusi Group karena kontrak kerjanya sudah habis. Saya juga diberi handover tugas untuk membuat laporan daily yakni laporan daily soc. Setelah itu karena daily laporan soc di PT. Digital Solusi Group masih mengharuskan kita input manual satu per satu maka saya berinisiatif membuat website yang mempermudah pencatatan serangan serta melaporkan temuan temuan serangan yang berhasil di tangkis oleh SIEM antivirus kepada perusahaan yang membayar jasa MSP kepada perusahaan PT. Digital Solusi Group.",
+        "Saya juga diberi tugas untuk installasi perangkat baru apabila perusahaan mengadakan penambahan perangkat untuk karyawan yang ada. Biasanya saya disuruh untuk setup mulai dari install ulang windows, pengecekan fisik, bahkan pengecekan performa."
+      ]
+    },
+    "learned": {
+      "tittle": "Pelajaran",
+      "paragraph": [
+        "Selama PKL saya telah banyak mempelajari hal baru yang belum saya ketahui selama ini selama saya menjadi IT Support Engineer. Banyak orang yang selama ini meremehkan tentang keamanan siber belakangan ini di jaman sekarang mitigasi tidak hanya cukup di lakukan dengan cara memasang antivirus saja. Banyak langkah langkah yang harus kita lakukan agar data kita aman.",
+        "Bahkan software yang selama ini kita pakai juga tidak luput dari celah keamanan yang sering kita rasa aman belum tentu terbebas dari celah keamanan selamanya. Banyak perusahaan – perusahaan yang berani membayar mahal untuk orang – orang yang mau melakukan test penyerangan pada system software mereka. Di sini saya menjadi sadar bahwasanya menjadi developer juga kita harus bisa memegang tanggung jawab keamanan data pengguna yang menggunakan jasa software kita.",
+        "Saya sadar bahwa tidak hanya cukup memastikan bahwa aplikasi yang kita kembangkan cukup hanya bisa berjalan pada perangkat yang dioperasikan. Saya sadar bahwa kita juga harus menjamin data pengguna juga aman ketika menggunakan aplikasi yang kita kembangkan agar mereka merasa aman dalam menggunakan aplikasi yang kita kembangkan.",
+        "Dari sini saya menjadi tahu bahwasannya cybersecurity juga tidak hanya cukup dengan memasang firewall dan antivirus saja. Bahkan sebagai developer pun juga bisa ikut andil dalam menutup celah keamanan pada aplikasi buatannya. Tidak hanya sekedar memsatikan celah itu tertutup bahkan banyak framework atau library yang tidak kita sadari kita pakai juga membawa celah keamanan yang besar. Maka dari itu memastikan software buatan kita saja sudah berjalan itu tidak cukup. Kita perlu melakukan audit juga untuk memastikan bahwa software buatan kita itu sudah cukup aman untuk di operasikan untuk pengguna."
+      ]
+    },
+    "challenges": {
+      "tittle": "Tantangan",
+      "paragraph": [
+        "Selama saya melaksanakan kegiatan PKL di PT Digital Solusi Group. Tantangan yang selalu saya temui selama melaksanakan kegiatan PKL nya Adalah dimana jika ada maintenance pada sisi penyedia software seperti Microsoft atau Kaspersky jika server mereka sedang mengalami down atau sedang memperbaiki masalah pada sisi mereka. Saya sering kali mengalami kesusahan jika saya tidak menemukan pemberitahuan apabila masalah software yang di jual merupakan problem di sisi mereka."
+      ]
+    }
+  }
+}

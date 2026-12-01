@@ -1,0 +1,52 @@
+{
+  "Competence": {
+    "title": "Kompetensi",
+    "introduction": "Selama saya melaksanakan kegiatan PKL, saya ditugaskan sebagai IT Support Engineer, yaitu sebagai teknis yang memastikan seluruh infrastruktur teknologi, perangkat keras dan perangkat lunak dalama organisasi dapat berjalan secara lancer, aman, dan efisien.",
+    "skillsIntroduction": "Selama Proses, Saya juga mempelajari beberapa keahlian serta ilmu yang bisa saya serap baik Hard skill dan soft Skill.",
+    "skills": [
+      {
+        "title": "Remote Desktop",
+        "description": "Kemampuan untuk merespon dan memperbaiki masalah computer pengguna dari jarak jauh menggunakan aplikasi remote baik (RDS Windows bawaan, Anydesk, Ultraviewer, dan Teamviewer)."
+      },
+      {
+        "title": "Sistem Ticketing",
+        "description": "Kemampuan untuk mencatat alur dan mendokumentasi kan penyelesaian masalah (Troubleshoooting) serta mencatat menggunakan ticketing system untuk mengelola keluhan pengguna."
+      },
+      {
+        "title": "Penguasaan system operasi (OS)",
+        "description": "Selama saya menjalankan PKL saya pernah meremote user yang memakai opersai windows, linux, dan mac os sehingga saya paham cara installasi, konfigurasi dan installasi pada operasi system nya, serta dasar dasar linux dan windows server."
+      },
+      {
+        "title": "Manajemen Hardware dan Software",
+        "description": "Mengerti spesifikasi komputer/laptop, merakit atau mengganti komponen (RAM, SSD, power supply), serta menginstal aplikasi perkantoran, driver, dan antivirus."
+      },
+      {
+        "title": "Reverse Engineering",
+        "description": "Selain sebagai IT support saya juga mempelajari hal baru di bidang cybersecurity yang berfokus di bidang software yakni Reverse Engineering yakni Teknik menganalisa aplikasi mobile atau website yang sudah di compile untuk mencari celah keamanan nya."
+      },
+      {
+        "title": "Malware Analysis",
+        "description": "Sebagai IT support saya juga mempelajari hal yang baru terkait mitigasi atau penanganan apabila ada malware yang berhasil masuk ke dalam system untuk menelaah apakah serangan ini murni atau hanya alarm palsu serta membuat laporan SOC terkait serangan yang mencoba masuk dan menyerang perangkat yang ada menggunakan SIEM."
+      },
+      {
+        "title": "Troubleshooting",
+        "description": "Sebagai IT support tugas utama dan yang paling penting yaitu troubleshooting terkait kendala user dalam mengoperasikan software yang dia beli, Tugas utama troubleshooting ini adalah mengidentifikasi, mendiagnosis, dan memperbaiki masalah atau gangguan pada sistem, perangkat keras, dan perangkat lunak agar kembali berfungsi normal"
+      }
+    ],
+    "projectsIntroduction": "Selain itu saya juga pernah mengikuti beberapa proyek yaitu terkait.",
+    "projects": [
+      {
+        "title": "Sertifikasi lisensi produk",
+        "description": "Pada awal Masa PKL saya, Saya di tugaskan untuk mempelajari beberapa produk terlebih dahulu sebelum saya menjalankan tugas sebagai IT Support Engineer yang bertujuan untuk memperluas pengetahuan saya tentang produk yang bersangkutan terkait apa yang di keluhkan nanti oleh sang pembeli atau user. Saya diminta untuk menyelesaikan beberapa sertifikasi terlebih dahulu menggunakan akun learning Pembimbing dan kakak senior saya dalam sertifikasi produk antivirus yakni Bitdefender Gravityzone dan juga Kaspersky Next EDR. Setelah itu saya di beri tugas untuk membuat website yang digunakan untuk membuat laporan daily SOC dan mengirimkan nya kepada perusahaan – perusahaan yang menggunakan jasa MSP pada Perusahaan saya."
+      },
+      {
+        "title": "Customer Services",
+        "description": "Setelah saya melakukan Sertifikasi dan mempelajari tentang informasi produk dan jasa di Perusahaan saya. Saya Ditugaskan untuk menghandle terkait masalah masalah yang user keluhkan terkait produk yang Perusahaan saya jual dibawah CV. Revantine Store yang merupakan anak dari Perusahaan Induk PT. Digital Solusi Group."
+      },
+      {
+        "title": "Pengelolaan dashboard antivirus gravityzone dan Kaspersky Next EDR",
+        "description": "Saya juga di tugaskan untuk mengelola dashboard SIEM dari Bitdefender gravityzone dan juga Kaspersky Next EDR untuk melakukan pengecekan apabila ada indikasi serangan dan segera melaporkan nya agar tim bagian sesi cybersecurity engineer nya segera bisa melakukan mitigasi atau penanganan segera apabila terjadinya indikasi serangan itu nyata."
+      }
+    ]
+  }
+}

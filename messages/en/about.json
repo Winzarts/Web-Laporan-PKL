@@ -1,0 +1,20 @@
+{
+  "About": {
+    "title": "About Me",
+    "paragraphs": [
+      "My name is Prayoga Majasta Mahendra, a student at SMK Negeri 8 Malang majoring in Software Engineering (RPL). I am currently in Grade 12, class RPL C. I am interested in technology, particularly software development in the form of websites, applications, and system software. I also enjoy exploring current developments in information technology and gathering information from various sources, including news, social media, and AI.",
+      "Outside the technology field, I have also taken on side jobs such as selling products. The products I have sold include game accounts, food, and beverages through both online and offline channels. I am someone who enjoys learning new things and gaining new experiences, such as developing IoT projects using ESP32 and learning new programming languages."
+    ],
+    "Biodata" : {
+      "fullname": "Prayoga Majasta Mahendra",
+      "ttl": "Malang, 9 February 2009",
+      "address": "North Dorowati Road Number 3",
+      "gender": "Male",
+      "agama": "Islam",
+      "sekolah": "SMKN 8 Malang",
+      "kelas": "XII RPL C",
+      "internplace": "PT Digital Solusi group",
+      "time": "6 Month"
+    }
+  }
+}

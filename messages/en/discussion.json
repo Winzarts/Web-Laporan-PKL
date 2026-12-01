@@ -1,0 +1,28 @@
+{
+  "Discussion": {
+    "title": "Discussion",
+    "completed": {
+      "tittle": "Task",
+      "paragraph": [
+        "As an internship student in the IT Support Engineering field, I was assigned to work as a customer service representative at CV Revantine Store under the guidance of my mentor, Mr. Henry. I was responsible for helping users resolve issues related to product activation, installation, and usage.",
+        "Before one of my senior colleagues left PT Digital Solusi Group after their employment contract ended, I was also given a handover of their daily reporting responsibilities, specifically the daily SOC report. Since the SOC reports at PT Digital Solusi Group still required manual data entry one item at a time, I took the initiative to build a website to simplify the recording of attacks and reporting of findings that had been blocked by the antivirus SIEM to companies subscribing to PT Digital Solusi Group's MSP services.",
+        "I was also assigned to install and configure new devices when the company purchased additional equipment for its employees. This usually involved setting up devices, reinstalling Windows, checking physical components, and testing performance."
+      ]
+    },
+    "learned": {
+      "tittle": "Lesson",
+      "paragraph": [
+        "During my internship, I learned many new things that I had not previously encountered as an IT Support Engineer. Many people underestimate cybersecurity, but in today's environment, mitigation cannot be achieved simply by installing antivirus software. There are many steps that must be taken to keep our data safe.",
+        "The software we use every day is also not free from security vulnerabilities. Software that we consider safe is not necessarily free from vulnerabilities forever. Many companies are willing to pay significant amounts to people who conduct penetration tests on their software systems. This made me realize that, as developers, we must also take responsibility for protecting the data of users who use our software.",
+        "I realized that it is not enough to ensure that an application we develop simply runs on the intended device. We must also ensure that user data remains secure when people use our applications, so they can feel safe using the software we create.",
+        "From this experience, I learned that cybersecurity is not only about installing firewalls and antivirus software. Developers can also play a role in closing security vulnerabilities in the applications they build. It is not enough to ensure that known vulnerabilities are fixed, because frameworks and libraries we use may also contain serious security issues. Therefore, ensuring that our software works correctly is not sufficient. We also need to conduct security audits to make sure the software is safe for users."
+      ]
+    },
+    "challenges": {
+      "tittle": "Challenges",
+      "paragraph": [
+        "During my internship at PT Digital Solusi Group, one recurring challenge was maintenance on the software providers' side, such as Microsoft or Kaspersky. When their servers were down or they were fixing issues in their services, I often had difficulty identifying the cause, especially when there was no announcement explaining that the problem originated from the provider."
+      ]
+    }
+  }
+}

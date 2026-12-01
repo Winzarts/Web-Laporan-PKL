@@ -1,0 +1,33 @@
+{
+  "Introduction": {
+    "title": "Pendahuluan",
+    "background": {
+      "title": "Latar Belakang",
+      "paragraphs": [
+        "Praktik Kerja Lapangan (PKL) merupakan salah satu bentuk kegiatan pembelajaran yang memberikan kesempatan kepada siswa untuk mengenal dan memahami dunia kerja secara langsung. Melalui kegiatan ini, siswa dapat menerapkan ilmu pengetahuan dan keterampilan yang telah diperoleh selama pembelajaran di sekolah ke dalam lingkungan kerja yang sesungguhnya.",
+        "Dalam perkembangan teknologi informasi yang semakin pesat, peran teknologi menjadi bagian penting dalam mendukung kelancaran operasional perusahaan. Salah satunya adalah peran IT Support yang bertanggung jawab dalam menjaga, memelihara, serta menangani berbagai permasalahan teknis pada perangkat komputer, perangkat lunak, jaringan, dan sistem teknologi informasi lainnya.",
+        "Dalam pelaksanaan PKL ini, saya mendapatkan kesempatan untuk menjalankan peran sebagai IT Support yang mendukung kegiatan operasional Customer Service. Meskipun tidak selalu berinteraksi langsung dengan pelanggan, IT Support memiliki peran penting di balik layar dalam memastikan perangkat dan sistem yang digunakan oleh Customer Service dapat berfungsi dengan baik.",
+        "Melalui kegiatan PKL ini, saya memperoleh pengalaman mengenai penanganan kendala teknis, instalasi dan konfigurasi perangkat lunak, pemeliharaan komputer, pengelolaan jaringan, serta pemberian dukungan teknis kepada pengguna. Pengalaman tersebut diharapkan dapat meningkatkan kemampuan, pengetahuan, kedisiplinan, dan kesiapan saya dalam menghadapi dunia kerja."
+      ]
+    },
+    "objectives": {
+      "title": "Tujuan PKL",
+      "items": [
+        "Memperoleh pengalaman kerja secara langsung di lingkungan perusahaan",
+        "Memahami proses penanganan masalah perangkat keras maupun perangkat lunak",
+        "Melatih kemampuan komunikasi, kerja sama tim, kedisiplinan, dan tanggung jawab",
+        "Meningkatkan kesiapan mental dan profesionalisme dalam menghadapi dunia kerja"
+      ]
+    },
+    "benefits": {
+      "title": "Manfaat PKL",
+      "items": [
+        "Memahami tugas, tanggung jawab, dan alur kerja seorang IT Support dalam lingkungan perusahaan",
+        "Memahami peran IT Support dalam mendukung kelancaran operasional Customer Service melalui penyediaan dukungan teknis",
+        "Meningkatkan kemampuan dalam menganalisis dan menyelesaikan permasalahan teknis secara sistematis",
+        "Mengembangkan sikap profesional, disiplin, tanggung jawab, serta kemampuan berkomunikasi dalam lingkungan kerja",
+        "Mempersiapkan diri agar memiliki kompetensi dan pengalaman yang sesuai dengan kebutuhan dunia industri"
+      ]
+    }
+  }
+}
