@@ -1,7 +1,7 @@
 {
   "Competence": {
     "title": "Kompetensi",
-    "introduction": "Selama saya melaksanakan kegiatan PKL, saya ditugaskan sebagai IT Support Engineer, yaitu sebagai teknis yang memastikan seluruh infrastruktur teknologi, perangkat keras dan perangkat lunak dalama organisasi dapat berjalan secara lancer, aman, dan efisien.",
+    "introduction": "Selama melaksanakan kegiatan Praktik Kerja Lapangan (PKL), saya mendapatkan kesempatan untuk menjalankan tugas sebagai IT Support Engineer. Posisi ini memiliki tanggung jawab dalam memastikan seluruh infrastruktur teknologi informasi, baik perangkat keras maupun perangkat lunak yang digunakan dalam organisasi, dapat beroperasi dengan baik, aman, dan efisien. Dalam menjalankan tugas tersebut, saya terlibat dalam berbagai kegiatan, mulai dari menangani kendala teknis yang dialami pengguna, melakukan instalasi dan konfigurasi perangkat, hingga melakukan pemeliharaan serta troubleshooting terhadap sistem dan aplikasi. Melalui pengalaman tersebut, saya memperoleh pemahaman yang lebih luas mengenai penerapan teknologi informasi di lingkungan kerja profesional serta mengembangkan kemampuan teknis dan komunikasi dalam memberikan solusi terhadap berbagai permasalahan yang dihadapi pengguna.",
     "skillsIntroduction": "Selama Proses, Saya juga mempelajari beberapa keahlian serta ilmu yang bisa saya serap baik Hard skill dan soft Skill.",
     "skills": [
       {
@@ -11,10 +11,6 @@
       {
         "title": "Sistem Ticketing",
         "description": "Kemampuan untuk mencatat alur dan mendokumentasi kan penyelesaian masalah (Troubleshoooting) serta mencatat menggunakan ticketing system untuk mengelola keluhan pengguna."
-      },
-      {
-        "title": "Penguasaan system operasi (OS)",
-        "description": "Selama saya menjalankan PKL saya pernah meremote user yang memakai opersai windows, linux, dan mac os sehingga saya paham cara installasi, konfigurasi dan installasi pada operasi system nya, serta dasar dasar linux dan windows server."
       },
       {
         "title": "Manajemen Hardware dan Software",

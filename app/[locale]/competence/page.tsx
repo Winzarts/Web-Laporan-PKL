@@ -13,7 +13,6 @@ const skillImages = [
   "/competence/hardware-software.jpg",
   "/competence/reverse-engineering.png",
   "/competence/malware-analysis.png",
-  "/competence/troubleshooting.png",
 ];
 
 export default async function Competence() {
@@ -84,15 +83,11 @@ export default async function Competence() {
               </p>
             </div>
 
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-6">
-              {competence.skills.map((skill, index) => (
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {competence.skills.slice(0, 6).map((skill, index) => (
                 <article
                   key={index}
-                  className={`overflow-hidden rounded-xl border border-foreground/10 bg-background transition-colors hover:border-foreground/30 lg:col-span-2 ${
-                    index === competence.skills.length - 1
-                      ? "lg:col-start-3"
-                      : ""
-                  }`}
+                  className="overflow-hidden rounded-xl border border-foreground/10 bg-background transition-colors hover:border-foreground/30"
                 >
                   <div className="relative aspect-video w-full overflow-hidden bg-foreground/5">
                     <Image

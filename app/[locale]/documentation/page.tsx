@@ -47,6 +47,11 @@ const photos = [
     alt: "Dokumentasi kegiatan 8",
     className: "",
   },
+  {
+    src: "/documentation/doc-9.jpg",
+    alt: "Dokumentasi Kegiatan 9",
+    className: ""
+  }
 ];
 
 export default async function Documentation() {

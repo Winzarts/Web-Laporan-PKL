@@ -60,11 +60,9 @@ export default async function Home() {
         {/* Introduction Section */}
         <section className="flex min-h-[calc(100svh-84px)] items-center justify-center overflow-hidden bg-secondary">
           <div className="mx-auto flex min-h-[calc(100svh-196px)] w-full max-w-7xl items-center justify-center px-5 sm:px-6 lg:px-8">
-            <div className="flex flex-col items-center justify-center text-center">
-              <h2 className="font-inter text-[16px] font-semibold sm:text-[20px] lg:text-[24px]">
-                {messages.Home.paragraphs}
-              </h2>
-            </div>
+            <h2 className="text-center font-inter text-16px font-semibold sm:text-14px lg:text-20px">
+              {messages.Home.paragraphs}
+            </h2>
           </div>
         </section>
       </main>
