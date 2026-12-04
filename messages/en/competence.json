@@ -1,51 +1,128 @@
 {
   "Competence": {
     "title": "Competencies",
-    "introduction": "During my internship, I was assigned as an IT Support Engineer, responsible for helping ensure that the organization's technology infrastructure, hardware, and software operated smoothly, securely, and efficiently.",
-    "skillsIntroduction": "Throughout the internship, I also learned and developed several technical and interpersonal skills.",
+    "introduction": "During my Internship Program (PKL), I had the opportunity to work as an IT Support Engineer. This role involved ensuring that all information technology infrastructure, including hardware and software used within the organization, operated properly, securely, and efficiently. In carrying out these responsibilities, I was involved in various activities, ranging from handling technical issues experienced by users and installing and configuring devices to performing system and application maintenance and troubleshooting. Through this experience, I gained a broader understanding of how information technology is implemented in a professional working environment while developing my technical and communication skills to provide solutions to various user-related problems.",
+    "skillsIntroduction": "Throughout my internship, I also learned and developed various technical and interpersonal skills through hands-on practice and guidance from my supervisors.",
     "skills": [
       {
         "title": "Remote Desktop",
-        "description": "The ability to respond to and resolve users' computer issues remotely using remote access applications, including the built-in Windows Remote Desktop Services (RDS), AnyDesk, UltraViewer, and TeamViewer."
+        "description": "The ability to remotely respond to and resolve technical issues on users' computers using remote desktop applications, such as Windows Remote Desktop Services (RDS), AnyDesk, UltraViewer, and TeamViewer.",
+        "steps": [
+          "Obtain the user's permission and ensure that the device to be accessed is connected to the internet.",
+          "Request the device address, ID, or remote desktop access code from the user.",
+          "Open the appropriate remote desktop application and enter the required access information.",
+          "Ask the user to approve the connection if the application requires confirmation.",
+          "Inspect the device's condition and identify the reported issue.",
+          "Apply the appropriate solution based on the identified cause, then ask the user to test the device again.",
+          "Terminate the remote session once the task is completed and document the resolution."
+        ]
       },
       {
         "title": "Ticketing System",
-        "description": "The ability to record workflows and document troubleshooting solutions, as well as use a ticketing system to manage user complaints."
-      },
-      {
-        "title": "Operating System (OS) Proficiency",
-        "description": "During my internship, I remotely assisted users working with Windows, Linux, and macOS. This helped me understand operating system installation and configuration, as well as the fundamentals of Linux and Windows Server."
+        "description": "The ability to record, manage, and document user issue reports, including troubleshooting procedures and resolution results, through a ticketing system.",
+        "steps": [
+          "Receive issue reports from users through the available support channels.",
+          "Gather relevant information, such as the reporter's identity, device, application, incident time, and error messages.",
+          "Create a new ticket and clearly document the issue chronology.",
+          "Assign an appropriate category and priority level based on the impact of the issue.",
+          "Perform initial investigations and document every troubleshooting action in the ticket.",
+          "Update the ticket status according to the progress of the resolution.",
+          "Confirm the resolution with the user and close the ticket once the issue has been resolved."
+        ]
       },
       {
         "title": "Hardware and Software Management",
-        "description": "Understanding computer and laptop specifications, assembling or replacing components (RAM, SSD, and power supply), and installing office applications, drivers, and antivirus software."
+        "description": "Understanding computer and laptop specifications and conditions, performing hardware installation or replacement of components such as RAM and SSDs, and installing office applications, drivers, and antivirus software.",
+        "steps": [
+          "Identify user requirements and inspect the device specifications.",
+          "Ensure that the device is powered off and disconnected from its power source before performing hardware maintenance.",
+          "Inspect the physical condition and internal components to identify damage or potential upgrade requirements.",
+          "Install or replace the necessary components according to the device's maintenance procedures.",
+          "Power on the device and ensure that the newly installed components are properly detected.",
+          "Install the operating system, drivers, office applications, or antivirus software according to user requirements and applicable licensing.",
+          "Perform functional tests to ensure that the device and all installed applications operate properly."
+        ]
       },
       {
         "title": "Reverse Engineering",
-        "description": "In addition to IT Support, I explored cybersecurity, particularly software-focused Reverse Engineering. This is the technique of analyzing compiled mobile applications or websites to identify security vulnerabilities."
+        "description": "Learning techniques for analyzing compiled mobile applications or websites to understand how applications work, examine component behavior, and identify potential security vulnerabilities within an authorized testing environment.",
+        "steps": [
+          "Define the analysis scope and ensure that the application or system is authorized for testing.",
+          "Gather initial information about the application, including its version, platform, and observed behavior.",
+          "Prepare an isolated analysis environment to prevent testing activities from affecting the primary device.",
+          "Examine the application structure and its analyzable components using appropriate tools.",
+          "Observe application workflows, network communications, and relevant data storage mechanisms.",
+          "Document potential vulnerabilities and validate findings safely without accessing unauthorized data.",
+          "Prepare a report containing findings, testing evidence, risk levels, and recommended remediation measures."
+        ]
       },
       {
         "title": "Malware Analysis",
-        "description": "As an IT Support intern, I also learned about mitigation and incident handling when malware enters a system. This involves examining whether an alert represents a real attack or a false alarm, as well as preparing SOC reports about attacks attempting to access and compromise devices using a SIEM."
+        "description": "Learning malware analysis and mitigation processes to help determine whether a security detection represents an actual threat or a false positive, as well as understanding Security Operations Center (SOC) reporting based on information obtained from SIEM systems.",
+        "steps": [
+          "Receive security notifications or alerts from antivirus dashboards or SIEM systems.",
+          "Review alert information, including the affected device, incident time, detection name, and severity level.",
+          "Collect relevant indicators, such as file names, file locations, hashes, and recorded activities.",
+          "Compare the findings with available threat intelligence to assess whether the detection is a potential threat or a false positive.",
+          "Follow escalation procedures and avoid executing suspicious files directly on work devices.",
+          "Forward the findings to the cybersecurity team for further validation and mitigation.",
+          "Prepare an SOC report containing an alert summary, investigation results, potential impact, and recommended response measures."
+        ]
       },
       {
         "title": "Troubleshooting",
-        "description": "As an IT support specialist, one of the main and most important responsibilities is troubleshooting issues encountered by users when operating the software they have purchased. The primary purpose of troubleshooting is to identify, diagnose, and resolve problems or disruptions involving systems, hardware, and software to restore them to normal working conditions."
+        "description": "The ability to identify, diagnose, and resolve issues involving systems, hardware, and software to restore normal functionality. This activity is one of the primary responsibilities of an IT Support service.",
+        "steps": [
+          "Receive user complaints and understand the symptoms of the reported issue.",
+          "Gather supporting information, such as error messages, recent changes, and device conditions.",
+          "Investigate possible causes involving hardware, operating systems, networks, or applications.",
+          "Determine the appropriate resolution based on the investigation results and potential risks.",
+          "Apply solutions systematically while avoiding unnecessary system modifications.",
+          "Retest the affected functionality with the user to ensure that the issue has been resolved.",
+          "Document the root cause, troubleshooting procedures, and final resolution."
+        ]
       }
     ],
-    "projectsIntroduction": "I also had the opportunity to take part in several projects, including:",
+    "projectsIntroduction": "In addition to developing my technical competencies, I also gained practical experience through several projects and activities related to IT Support services and information security.",
     "projects": [
       {
-        "title": "Product License Certification",
-        "description": "At the beginning of my internship, I was assigned to study several products before starting my duties as an IT Support Engineer. The purpose was to broaden my understanding of the products and the issues that buyers or users might report. I was asked to complete several certifications using the learning accounts of my supervisor and senior colleagues, including certifications for Bitdefender GravityZone and Kaspersky Next EDR antivirus products. After that, I was assigned to create a website for preparing daily SOC reports and sending them to companies using my company's Managed Service Provider (MSP) services."
+        "title": "Product Licensing Certifications",
+        "description": "At the beginning of my internship, I was assigned to study several products before carrying out my responsibilities as an IT Support Engineer. This activity aimed to broaden my understanding of product features, licensing, and potential issues experienced by users. I completed several certifications through learning accounts provided by my supervisors and senior colleagues, particularly for Bitdefender GravityZone and Kaspersky Next EDR antivirus products. Afterwards, I was also assigned to develop a website to assist with the preparation of daily SOC reports and their submission to companies using Managed Service Provider (MSP) services.",
+        "steps": [
+          "Study product materials, key features, license types, and the security protection functions provided.",
+          "Complete learning modules and certification assessments using authorized learning accounts.",
+          "Document important features and examples of potential issues that users might report.",
+          "Explore the Bitdefender GravityZone and Kaspersky Next EDR dashboards to understand the information displayed.",
+          "Identify daily SOC reporting requirements together with my supervisor.",
+          "Develop and test a website designed to assist with SOC report preparation.",
+          "Ensure that reports are properly organized before being submitted to companies using MSP services."
+        ]
       },
       {
         "title": "Customer Service",
-        "description": "After completing the certifications and studying the information about the company's products and services, I was assigned to handle user issues related to products sold by CV Revantine Store, a subsidiary of PT Digital Solusi Group."
+        "description": "After studying the company's products and services, I was assigned to assist with handling customer complaints related to products sold by CV. Revantine Store, which is part of PT. Digital Solusi Group. This activity helped me improve my communication skills, product knowledge, and ability to provide initial solutions to customers.",
+        "steps": [
+          "Receive customer inquiries or complaints through available customer service communication channels.",
+          "Identify the products or services being used and understand the issues reported by customers.",
+          "Ask relevant follow-up questions to gather the necessary information.",
+          "Review product documentation and applicable troubleshooting procedures.",
+          "Provide initial guidance or solutions using clear and easy-to-understand language.",
+          "Escalate issues to the technical team when further investigation is required.",
+          "Confirm the resolution with the customer and document the complaint for service records."
+        ]
       },
       {
         "title": "Bitdefender GravityZone and Kaspersky Next EDR Dashboard Management",
-        "description": "I was also assigned to manage the SIEM dashboards of Bitdefender GravityZone and Kaspersky Next EDR. My responsibilities included checking for indications of attacks and reporting them promptly so that the Cybersecurity Engineer team could carry out mitigation or take immediate action if an actual attack was detected."
+        "description": "I was also assigned to assist in monitoring the Bitdefender GravityZone and Kaspersky Next EDR security dashboards to identify potential threats affecting managed devices. Whenever an alert requiring further investigation was detected, the relevant information was reported to the Cybersecurity Engineer team for validation and handling in accordance with established procedures.",
+        "steps": [
+          "Access the dashboards using the accounts and permissions provided.",
+          "Review security summaries, notifications, and alert lists from managed devices.",
+          "Identify alerts that require further investigation based on their severity and detection information.",
+          "Examine incident details, affected devices, detection timestamps, and available threat indicators.",
+          "Record important information and avoid taking actions beyond the authorized scope of responsibility.",
+          "Report suspicious alerts to the Cybersecurity Engineer team for further validation and mitigation.",
+          "Monitor updates on incident resolution and document the investigation results."
+        ]
       }
     ]
   }

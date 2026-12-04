@@ -2,46 +2,127 @@
   "Competence": {
     "title": "Kompetensi",
     "introduction": "Selama melaksanakan kegiatan Praktik Kerja Lapangan (PKL), saya mendapatkan kesempatan untuk menjalankan tugas sebagai IT Support Engineer. Posisi ini memiliki tanggung jawab dalam memastikan seluruh infrastruktur teknologi informasi, baik perangkat keras maupun perangkat lunak yang digunakan dalam organisasi, dapat beroperasi dengan baik, aman, dan efisien. Dalam menjalankan tugas tersebut, saya terlibat dalam berbagai kegiatan, mulai dari menangani kendala teknis yang dialami pengguna, melakukan instalasi dan konfigurasi perangkat, hingga melakukan pemeliharaan serta troubleshooting terhadap sistem dan aplikasi. Melalui pengalaman tersebut, saya memperoleh pemahaman yang lebih luas mengenai penerapan teknologi informasi di lingkungan kerja profesional serta mengembangkan kemampuan teknis dan komunikasi dalam memberikan solusi terhadap berbagai permasalahan yang dihadapi pengguna.",
-    "skillsIntroduction": "Selama Proses, Saya juga mempelajari beberapa keahlian serta ilmu yang bisa saya serap baik Hard skill dan soft Skill.",
+    "skillsIntroduction": "Selama proses PKL, saya juga mempelajari dan mengembangkan berbagai keahlian, baik hard skill maupun soft skill, melalui praktik langsung dan pendampingan dari pembimbing.",
     "skills": [
       {
         "title": "Remote Desktop",
-        "description": "Kemampuan untuk merespon dan memperbaiki masalah computer pengguna dari jarak jauh menggunakan aplikasi remote baik (RDS Windows bawaan, Anydesk, Ultraviewer, dan Teamviewer)."
+        "description": "Kemampuan untuk merespons dan menangani kendala pada komputer pengguna dari jarak jauh menggunakan aplikasi remote desktop, seperti Remote Desktop Services (RDS) bawaan Windows, AnyDesk, UltraViewer, dan TeamViewer.",
+        "steps": [
+          "Meminta persetujuan pengguna dan memastikan perangkat yang akan diakses terhubung ke internet.",
+          "Meminta alamat perangkat, ID, atau kode akses remote desktop dari pengguna.",
+          "Membuka aplikasi remote desktop yang sesuai dan memasukkan informasi akses.",
+          "Meminta pengguna menyetujui koneksi apabila aplikasi memerlukan konfirmasi.",
+          "Memeriksa kondisi perangkat dan mengidentifikasi kendala yang dilaporkan.",
+          "Melakukan perbaikan sesuai penyebab masalah, kemudian meminta pengguna menguji kembali perangkat.",
+          "Mengakhiri sesi remote setelah pekerjaan selesai dan mendokumentasikan hasil penanganan."
+        ]
       },
       {
         "title": "Sistem Ticketing",
-        "description": "Kemampuan untuk mencatat alur dan mendokumentasi kan penyelesaian masalah (Troubleshoooting) serta mencatat menggunakan ticketing system untuk mengelola keluhan pengguna."
+        "description": "Kemampuan mencatat, mengelola, dan mendokumentasikan laporan kendala pengguna beserta proses troubleshooting dan hasil penyelesaiannya melalui sistem ticketing.",
+        "steps": [
+          "Menerima laporan kendala dari pengguna melalui kanal layanan yang tersedia.",
+          "Mengumpulkan informasi seperti identitas pelapor, perangkat, aplikasi, waktu kejadian, dan pesan kesalahan.",
+          "Membuat tiket baru serta menuliskan kronologi masalah secara jelas.",
+          "Menentukan kategori dan tingkat prioritas berdasarkan dampak kendala.",
+          "Melakukan pemeriksaan dan mencatat setiap tindakan troubleshooting pada tiket.",
+          "Memperbarui status tiket sesuai perkembangan penanganan.",
+          "Mengonfirmasi hasil perbaikan kepada pengguna, kemudian menutup tiket apabila masalah telah selesai."
+        ]
       },
       {
         "title": "Manajemen Hardware dan Software",
-        "description": "Mengerti spesifikasi komputer/laptop, merakit atau mengganti komponen (RAM, SSD, power supply), serta menginstal aplikasi perkantoran, driver, dan antivirus."
+        "description": "Memahami spesifikasi dan kondisi komputer atau laptop, melakukan pemasangan maupun penggantian komponen seperti RAM dan SSD, serta menginstal aplikasi perkantoran, driver, dan antivirus.",
+        "steps": [
+          "Mengidentifikasi kebutuhan pengguna dan memeriksa spesifikasi perangkat.",
+          "Memastikan perangkat dimatikan dan sumber daya listrik dilepas sebelum melakukan pekerjaan hardware.",
+          "Memeriksa kondisi fisik serta komponen perangkat untuk menemukan kerusakan atau kebutuhan peningkatan.",
+          "Melakukan pemasangan atau penggantian komponen yang diperlukan sesuai prosedur perangkat.",
+          "Menghidupkan perangkat dan memastikan komponen baru terdeteksi dengan benar.",
+          "Menginstal sistem operasi, driver, aplikasi perkantoran, atau antivirus sesuai kebutuhan dan lisensi.",
+          "Melakukan pengujian fungsi perangkat serta memastikan seluruh aplikasi berjalan dengan baik."
+        ]
       },
       {
         "title": "Reverse Engineering",
-        "description": "Selain sebagai IT support saya juga mempelajari hal baru di bidang cybersecurity yang berfokus di bidang software yakni Reverse Engineering yakni Teknik menganalisa aplikasi mobile atau website yang sudah di compile untuk mencari celah keamanan nya."
+        "description": "Mempelajari teknik analisis aplikasi mobile atau website yang telah dikompilasi untuk memahami cara kerja aplikasi, memeriksa perilaku komponen, serta mengidentifikasi potensi kelemahan keamanan dalam lingkungan pengujian yang memiliki izin.",
+        "steps": [
+          "Menentukan ruang lingkup analisis dan memastikan aplikasi atau sistem boleh diuji.",
+          "Mengumpulkan informasi awal mengenai aplikasi, versi, platform, dan perilaku yang diamati.",
+          "Menyiapkan lingkungan analisis yang terisolasi agar pengujian tidak mengganggu perangkat utama.",
+          "Memeriksa struktur aplikasi dan komponen yang dapat dianalisis menggunakan alat yang sesuai.",
+          "Mengamati alur kerja aplikasi, komunikasi jaringan, serta penyimpanan data yang relevan.",
+          "Mencatat indikasi kelemahan dan melakukan validasi secara aman tanpa mengakses data yang tidak berwenang.",
+          "Menyusun temuan, bukti pengujian, tingkat risiko, dan rekomendasi perbaikan."
+        ]
       },
       {
         "title": "Malware Analysis",
-        "description": "Sebagai IT support saya juga mempelajari hal yang baru terkait mitigasi atau penanganan apabila ada malware yang berhasil masuk ke dalam system untuk menelaah apakah serangan ini murni atau hanya alarm palsu serta membuat laporan SOC terkait serangan yang mencoba masuk dan menyerang perangkat yang ada menggunakan SIEM."
+        "description": "Mempelajari proses analisis dan mitigasi malware untuk membantu menentukan apakah suatu deteksi merupakan ancaman nyata atau false positive, serta memahami pembuatan laporan Security Operations Center (SOC) berdasarkan informasi dari sistem SIEM.",
+        "steps": [
+          "Menerima notifikasi atau alert keamanan dari dashboard antivirus maupun SIEM.",
+          "Memeriksa informasi alert, seperti perangkat terdampak, waktu kejadian, nama deteksi, dan tingkat keparahan.",
+          "Mengumpulkan indikator yang relevan, seperti nama file, lokasi file, hash, dan aktivitas yang tercatat.",
+          "Membandingkan temuan dengan informasi keamanan yang tersedia untuk menilai kemungkinan ancaman atau false positive.",
+          "Mengikuti prosedur eskalasi dan tidak menjalankan file mencurigakan secara langsung pada perangkat kerja.",
+          "Meneruskan temuan kepada tim cybersecurity untuk validasi dan tindakan mitigasi lebih lanjut.",
+          "Menyusun laporan SOC yang berisi ringkasan alert, hasil pemeriksaan, dampak, dan rekomendasi penanganan."
+        ]
       },
       {
         "title": "Troubleshooting",
-        "description": "Sebagai IT support tugas utama dan yang paling penting yaitu troubleshooting terkait kendala user dalam mengoperasikan software yang dia beli, Tugas utama troubleshooting ini adalah mengidentifikasi, mendiagnosis, dan memperbaiki masalah atau gangguan pada sistem, perangkat keras, dan perangkat lunak agar kembali berfungsi normal"
+        "description": "Kemampuan mengidentifikasi, mendiagnosis, dan menangani gangguan pada sistem, perangkat keras, maupun perangkat lunak agar dapat kembali berfungsi dengan normal. Kegiatan ini menjadi salah satu tanggung jawab utama dalam layanan IT Support.",
+        "steps": [
+          "Menerima keluhan pengguna dan memahami gejala masalah yang terjadi.",
+          "Mengumpulkan informasi pendukung, seperti pesan kesalahan, perubahan terakhir, dan kondisi perangkat.",
+          "Memeriksa kemungkinan penyebab dari sisi perangkat keras, sistem operasi, jaringan, atau aplikasi.",
+          "Menentukan langkah penanganan berdasarkan hasil pemeriksaan dan tingkat risiko.",
+          "Menerapkan solusi secara bertahap serta menghindari perubahan yang tidak diperlukan.",
+          "Menguji kembali fungsi yang bermasalah bersama pengguna untuk memastikan kendala teratasi.",
+          "Mencatat penyebab, langkah perbaikan, dan hasil akhir sebagai dokumentasi."
+        ]
       }
     ],
-    "projectsIntroduction": "Selain itu saya juga pernah mengikuti beberapa proyek yaitu terkait.",
+    "projectsIntroduction": "Selain mengembangkan kompetensi teknis, saya juga memperoleh pengalaman melalui beberapa kegiatan dan proyek yang berkaitan dengan layanan IT Support serta keamanan informasi.",
     "projects": [
       {
-        "title": "Sertifikasi lisensi produk",
-        "description": "Pada awal Masa PKL saya, Saya di tugaskan untuk mempelajari beberapa produk terlebih dahulu sebelum saya menjalankan tugas sebagai IT Support Engineer yang bertujuan untuk memperluas pengetahuan saya tentang produk yang bersangkutan terkait apa yang di keluhkan nanti oleh sang pembeli atau user. Saya diminta untuk menyelesaikan beberapa sertifikasi terlebih dahulu menggunakan akun learning Pembimbing dan kakak senior saya dalam sertifikasi produk antivirus yakni Bitdefender Gravityzone dan juga Kaspersky Next EDR. Setelah itu saya di beri tugas untuk membuat website yang digunakan untuk membuat laporan daily SOC dan mengirimkan nya kepada perusahaan – perusahaan yang menggunakan jasa MSP pada Perusahaan saya."
+        "title": "Sertifikasi Lisensi Produk",
+        "description": "Pada awal masa PKL, saya ditugaskan mempelajari beberapa produk sebelum menjalankan tugas sebagai IT Support Engineer. Kegiatan ini bertujuan memperluas pemahaman mengenai fitur, lisensi, dan kendala yang mungkin dialami pengguna. Saya menyelesaikan beberapa sertifikasi melalui akun pembelajaran yang disediakan pembimbing dan senior, khususnya untuk produk antivirus Bitdefender GravityZone dan Kaspersky Next EDR. Setelah itu, saya juga mendapat tugas membuat website untuk membantu penyusunan laporan daily SOC dan pengirimannya kepada perusahaan yang menggunakan layanan Managed Service Provider (MSP).",
+        "steps": [
+          "Mempelajari materi produk, fitur utama, jenis lisensi, dan fungsi perlindungan yang disediakan.",
+          "Mengikuti modul pembelajaran serta evaluasi sertifikasi melalui akun pembelajaran yang telah diizinkan.",
+          "Mencatat fitur penting dan contoh kendala yang berpotensi dilaporkan oleh pengguna.",
+          "Mempelajari dashboard Bitdefender GravityZone dan Kaspersky Next EDR untuk memahami informasi yang ditampilkan.",
+          "Mengidentifikasi kebutuhan pelaporan daily SOC bersama pembimbing.",
+          "Membuat dan menguji website yang digunakan untuk membantu penyusunan laporan SOC.",
+          "Memastikan hasil laporan tersusun dengan baik sebelum diteruskan kepada perusahaan pengguna layanan MSP."
+        ]
       },
       {
         "title": "Customer Services",
-        "description": "Setelah saya melakukan Sertifikasi dan mempelajari tentang informasi produk dan jasa di Perusahaan saya. Saya Ditugaskan untuk menghandle terkait masalah masalah yang user keluhkan terkait produk yang Perusahaan saya jual dibawah CV. Revantine Store yang merupakan anak dari Perusahaan Induk PT. Digital Solusi Group."
+        "description": "Setelah mempelajari informasi produk dan layanan perusahaan, saya ditugaskan membantu menangani keluhan pengguna terkait produk yang dijual oleh CV. Revantine Store, yang merupakan bagian dari PT. Digital Solusi Group. Kegiatan ini melatih kemampuan komunikasi, pemahaman produk, dan pemberian solusi awal kepada pengguna.",
+        "steps": [
+          "Menerima pertanyaan atau keluhan pengguna melalui kanal komunikasi layanan pelanggan.",
+          "Mengidentifikasi produk atau layanan yang digunakan serta memahami kendala yang disampaikan.",
+          "Mengajukan pertanyaan pendukung untuk memperoleh informasi yang diperlukan.",
+          "Memeriksa panduan produk dan prosedur penanganan yang sesuai.",
+          "Memberikan arahan atau solusi awal dengan bahasa yang jelas dan mudah dipahami.",
+          "Melakukan eskalasi kepada tim teknis apabila kendala membutuhkan pemeriksaan lebih lanjut.",
+          "Mengonfirmasi hasil penanganan dan mencatat keluhan sebagai dokumentasi layanan."
+        ]
       },
       {
-        "title": "Pengelolaan dashboard antivirus gravityzone dan Kaspersky Next EDR",
-        "description": "Saya juga di tugaskan untuk mengelola dashboard SIEM dari Bitdefender gravityzone dan juga Kaspersky Next EDR untuk melakukan pengecekan apabila ada indikasi serangan dan segera melaporkan nya agar tim bagian sesi cybersecurity engineer nya segera bisa melakukan mitigasi atau penanganan segera apabila terjadinya indikasi serangan itu nyata."
+        "title": "Pengelolaan Dashboard Antivirus GravityZone dan Kaspersky Next EDR",
+        "description": "Saya juga ditugaskan membantu memantau dashboard keamanan Bitdefender GravityZone dan Kaspersky Next EDR untuk memeriksa indikasi serangan pada perangkat yang dikelola. Apabila ditemukan alert yang memerlukan pemeriksaan lebih lanjut, informasi tersebut dilaporkan kepada tim Cybersecurity Engineer agar dapat divalidasi dan ditangani sesuai prosedur.",
+        "steps": [
+          "Masuk ke dashboard menggunakan akun dan hak akses yang telah diberikan.",
+          "Memeriksa ringkasan keamanan, notifikasi, dan daftar alert pada perangkat yang dikelola.",
+          "Memilih alert yang perlu ditinjau berdasarkan tingkat keparahan dan informasi deteksinya.",
+          "Memeriksa detail kejadian, perangkat terdampak, waktu deteksi, serta indikator ancaman yang tersedia.",
+          "Mencatat informasi penting dan menghindari tindakan yang berada di luar kewenangan.",
+          "Melaporkan alert yang mencurigakan kepada tim Cybersecurity Engineer untuk validasi dan mitigasi.",
+          "Memantau pembaruan status penanganan dan mendokumentasikan hasil pemeriksaan."
+        ]
       }
     ]
   }
