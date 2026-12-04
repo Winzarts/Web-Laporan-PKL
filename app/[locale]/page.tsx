@@ -58,11 +58,16 @@ export default async function Home() {
         </section>
 
         {/* Introduction Section */}
-        <section className="flex min-h-[calc(100svh-84px)] items-center justify-center overflow-hidden bg-secondary">
-          <div className="mx-auto flex min-h-[calc(100svh-196px)] w-full max-w-7xl items-center justify-center px-5 sm:px-6 lg:px-8">
-            <h2 className="text-center font-inter text-16px font-semibold sm:text-14px lg:text-20px">
-              {messages.Home.paragraphs}
-            </h2>
+        <section className="flex min-h-[calc(100svh-84px)] items-center justify-center overflow-hidden bg-secondary py-20">
+          <div className="mx-auto flex w-full max-w-4xl flex-col gap-6 px-5 sm:px-6 lg:px-8">
+            {messages.Home.paragraphs.map((paragraph, index) => (
+              <p
+                key={index}
+                className="text-center font-inter text-sm leading-8 text-foreground/80 sm:text-base sm:leading-9"
+              >
+                {paragraph}
+              </p>
+            ))}
           </div>
         </section>
       </main>
